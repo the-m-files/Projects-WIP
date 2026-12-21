@@ -10,6 +10,7 @@ def calc_next_n(n):
 
 ask_for_n = int(input("enter starting number"))
 n = calc_next_n(ask_for_n)
+print(n)
 while True:
     if calc_next_n(n) != "STOP":
         n = calc_next_n(n)

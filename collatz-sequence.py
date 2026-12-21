@@ -4,6 +4,7 @@ def calc_next_n(n):
     else:
         n = (n*3)+1
     if n == 1:
+        print(n)
         return "STOP"
     return n
 

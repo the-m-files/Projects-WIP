@@ -1,0 +1,236 @@
+#this is my second problem of euler project
+import random
+#from random import choice
+sentence = """
+resink
+transversomedial
+pharyngopathy
+postmineral
+myelosyphilis
+silverer
+evincement
+phrygium
+punnigram
+imminution
+environmental
+sleepify
+nope
+wauken
+indignance
+knotwort
+apocodeine
+escortee
+dogwatch
+eaglewood
+unbrotherliness
+mulse
+dermobranchiata
+typhic
+poststertorous
+indevout
+anatomicopathologic
+unimpenetrable
+hoggy
+urrhodin
+Dioecia
+unchapter
+nonumbilicate
+zwitterionic
+apportionable
+ferulic
+statefulness
+pharyngotonsillitis
+Mimulus
+recce
+mutinously
+reboant
+marshwort
+lupoid
+chromatophilic
+lauder
+nirles
+esthesiometer
+semisocial
+unbeing
+kangaroo
+takosis
+inconvertibility
+anesthetist
+rumorproof
+thoracoscopy
+euphorbium
+bizet
+song
+dolichocephali
+platemaker
+vesicupapular
+electroforming
+dilatingly
+meethelp
+loincloth
+avowably
+counterindicate
+treacliness
+Epigonus
+airmark
+polarography
+precomposition
+lemography
+Apinage
+Taal
+logology
+probeer
+randomization
+poditic
+individualize
+castigate
+Biloculina
+overscrub
+koolah
+weetless
+erased
+layery
+discontinuee
+anaphylatoxin
+unwounded
+personalism
+howitzer
+hexahydroxy
+koku
+reamer
+tonguiness
+microgametocyte
+baba
+ludefisk
+novelwright
+swinehull
+Odonata
+indefinable
+faineance
+nidologist
+supracargo
+beriberic
+betso
+archheart
+snary
+Viminal
+Pygopodidae
+acetylenediurein
+asphalt
+preimpress
+fountainlet
+bejel
+unpictorially
+heliophyte
+chimopeelagic
+warison
+antivaccinist
+overtwine
+preremove
+nerval
+bufonite
+eradicator
+turtling
+winrace
+psychographic
+impalpably
+amygdalase
+Octogynia
+brimming
+grist
+casave
+brazilein
+afluking
+meliceris
+portative
+unsteck
+Madelon
+barramunda
+optotechnics
+metapterygium
+unromanticalness
+Jacobinism
+pricklingly
+blameless
+elderhood
+committeewoman
+comicocynical
+aggrate
+stentoronic
+flatwise
+bipyridyl
+untastable
+aegerian
+unmistrusted
+quadrigamist
+Meleagrinae
+helvite
+neuralist
+Swietenia
+unpleadable
+colorably
+mogilalism
+consequently
+atamasco
+inhospitality
+noncarnivorous
+counterruin
+gryposis
+ringe
+displeasedly
+incenter
+gallycrow
+whincow
+repudiationist
+unagile
+chaplain
+bekerchief
+subproduct
+pointingly
+Physonectae
+bumpingly
+hateful
+endogenous
+facticide
+velours
+carmoisin
+reaccomplish
+protistic
+recuperance
+tech
+withywind
+Galen
+Slavistic
+escropulo
+deglutination
+hydramnios
+Amphion
+beguilement
+glottiscope
+propagation
+entrancement
+disbelief
+goatlike
+Tanyoan"""
+while True:
+    words = sentence.split("\n")
+    chosen = random.choice(words)
+    scrambled = list(tuple(chosen))
+    random.shuffle(scrambled)
+    word = ""
+    for letter in scrambled:
+        word += letter
+    print(word)
+    uinput = str(input("please enter your unscrambled guess: "))
+    if uinput == chosen:
+        reply = input("Congrats, you unscrambled the word do you want to (q)uit or (c)ontinue")
+        if reply.lower() == "q":
+            break
+        else:
+            continue
+    else:
+        reply = input("Wrong, the chosen word was: " + chosen + ". would you like to (q)uit or (c)ontinue")
+        if reply.lower() == "q":
+            break
+        else:
+            continue

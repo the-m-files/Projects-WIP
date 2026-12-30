@@ -1,4 +1,5 @@
-def quadratic_solver(a, b, c):
+def quadratic_solver(a, b, c):\
+    """This is a quadratic solver function that uses the quadratic formula and returns the roots. works for complex too, but gives it in written form and not evaluated"""
     if a == 0:
         print("invalid input, a can't be zero")
     else:
